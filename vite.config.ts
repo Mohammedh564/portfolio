@@ -9,7 +9,7 @@ export default defineConfig(({ mode }) => {
     plugins: [react(), tailwindcss()],
     build: {
       target: 'es2020',
-      // The portable HTML includes binary images, fonts and all scripts.
+      // The portable HTML includes binary images, the CV, fonts and all scripts.
       chunkSizeWarningLimit: offline ? 1100 : 500,
       outDir: offline ? 'offline' : 'dist',
       assetsInlineLimit: offline ? Number.MAX_SAFE_INTEGER : 4096,

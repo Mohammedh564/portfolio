@@ -1,8 +1,9 @@
 import { useRef, useState, useEffect } from 'react'
-import { ArrowDown, ArrowUp, Check, ChevronDown, Copy, Mail, MapPin, Mouse } from 'lucide-react'
+import { ArrowDown, ArrowUp, Check, ChevronDown, Copy, Download, MapPin, Mouse } from 'lucide-react'
 import { github, linkedIn, email, intro, about, exploring, skills, entries } from './bio'
 import { Reveal } from './Reveal'
 import { Fold } from './Fold'
+import cv from './Mohammed-Hussein-CV.pdf?url'
 function Socials() {
   return (
     <div className="socials flex items-center">
@@ -41,9 +42,9 @@ export function Intro() {
             <a className="button primary" href="#projects">
               Explore My Work <ArrowDown size={18} />
             </a>
-            <a className="button" href={`mailto:${email}?subject=CV%20request`}>
-              <Mail size={18} />
-              Request CV
+            <a className="button" download="Mohammed-Hussein-CV.pdf" href={cv}>
+              <Download size={18} />
+              Download CV
             </a>
             <Socials />
           </div>
